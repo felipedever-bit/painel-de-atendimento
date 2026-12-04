@@ -1,8 +1,12 @@
 # AtendeBem — painel de atendimento
 
-Protótipo de estudo de uma interface para registrar e acompanhar solicitações de atendimento. Foi pensado como um exercício de organização de informações e criação de ferramentas digitais simples para pequenos negócios.
+Painel compacto de estudo, com visual simples, para uma interface para registrar e acompanhar solicitações de atendimento. Foi pensado como um exercício de organização de informações e criação de ferramentas digitais simples para pequenos negócios.
 
 > Este projeto usa somente informações fictícias. Não insira dados reais de clientes.
+
+## Interface
+
+Layout em uma única coluna, sem menu lateral, com resumo discreto e tabela de solicitações. Cores neutras e espaçamento compacto para manter o foco nos registros.
 
 ## O que dá para fazer
 
