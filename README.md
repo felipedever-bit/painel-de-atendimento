@@ -1,46 +1,23 @@
-# AtendeBem — painel de atendimento
+# AtendeBem
 
-Painel compacto de estudo, com visual simples, para uma interface para registrar e acompanhar solicitações de atendimento. Foi pensado como um exercício de organização de informações e criação de ferramentas digitais simples para pequenos negócios.
+Projeto de estudo de Felipe Soares, desenvolvido com apoio de IA. Une uma fila de atendimentos a um simulador de situações de uma cooperativa fictícia.
 
-> Este projeto usa somente informações fictícias. Não insira dados reais de clientes.
+## Experimente
 
-## Interface
+Abra [a demonstração](https://felipedever-bit.github.io/painel-de-atendimento/) e clique em **Simular atendimento**. Escolha um caso, veja o feedback de cada resposta e, ao final, registre o pedido fictício na fila. Na fila, você pode buscar, filtrar, mudar o status ou desfazer uma remoção.
 
-Layout em uma única coluna, sem menu lateral, com resumo discreto e tabela de solicitações. Cores neutras e espaçamento compacto para manter o foco nos registros.
+- **Mensagem suspeita**: acolhimento, proteção de códigos e verificação por canais oficiais.
+- **Inclusão digital**: orientar no ritmo da pessoa, sem tomar o controle do aparelho.
+- **Primeiro contato de uma MEI**: entender a necessidade e encaminhar, sem oferecer ou prometer crédito.
 
-## O que dá para fazer
+## Como funciona
 
-- Ver um resumo de solicitações abertas, em andamento e concluídas.
-- Buscar por nome demonstrativo, assunto ou resumo.
-- Filtrar por status e assunto.
-- Registrar uma solicitação de demonstração.
-- Alterar o status ou remover um registro.
-- Manter os dados no armazenamento local do navegador (`localStorage`).
-- Usar o painel em telas grandes e pequenas.
+HTML, CSS e JavaScript, sem dependências, login ou servidor. Abra `index.html` no navegador. A fila usa armazenamento local; os dados não são enviados a um servidor. O simulador só adiciona o caso à fila depois que a pessoa confirma o formulário. O projeto não tem vínculo com instituições financeiras, não avalia candidatos e não usa dados reais.
 
-## Como abrir
+### Referências
 
-1. Baixe ou clone este repositório.
-2. Abra `index.html` em um navegador moderno.
+- [Banco Central: o que fazer em caso de fraude](https://www.bcb.gov.br/meubc/faqs/p/o-que-fazer-em-caso-de-golpe-fraude-ou-um-crime)
+- [Sicoob: dicas de segurança](https://www.sicoob.com.br/web/sicoobleste/dicas-seguranca)
+- [Sicredi: segurança](https://www.sicredi.com.br/site/seguranca/)
 
-Não é necessário instalar dependências nem configurar um servidor. Os registros são locais ao navegador e não são enviados a um servidor.
-
-## Tecnologias
-
-- HTML semântico
-- CSS responsivo
-- JavaScript sem bibliotecas externas
-- `localStorage` para persistência local da demonstração
-
-## Limites desta demonstração
-
-Este protótipo não tem login, banco de dados, sincronização entre dispositivos nem integração com cooperativas ou empresas. Os dados iniciais são fictícios. Ele não deve ser usado para guardar informações de clientes.
-
-## Próximos passos de aprendizagem
-
-1. Separar HTML, CSS e JavaScript em arquivos próprios.
-2. Criar testes manuais dos fluxos de inclusão, filtro e mudança de status.
-3. Aprender a publicar uma versão estática e documentar melhorias.
-4. Só depois estudar autenticação e banco de dados, com dados de teste.
-
-Projeto de portfólio de estudo criado com apoio de ferramentas de IA. Antes de apresentar em uma entrevista, personalize a interface e pratique explicar cada recurso e suas limitações.
+Os casos, os textos e a interface são originais. As fontes serviram para embasar as orientações gerais do exercício.
